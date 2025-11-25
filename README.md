@@ -1,6 +1,6 @@
 # PDF to Form.io Converter
 
-Convert PDF forms to Form.io JSON schema using Claude 3.5 Sonnet via AWS Bedrock. Claude analyzes your PDF visually and generates intelligent Form.io schemas with proper field types, validation, and structure.
+Convert PDF forms to Form.io JSON schema using Claude 4.5 Sonnet via AWS Bedrock. Claude analyzes your PDF visually and generates intelligent Form.io schemas with proper field types, validation, and structure.
 
 ## Features
 
@@ -25,7 +25,7 @@ Convert PDF forms to Form.io JSON schema using Claude 3.5 Sonnet via AWS Bedrock
 
 ```bash
 # Clone the repository
-git clone https://github.com/yourusername/pdf-to-formio.git
+git clone https://github.com/cluedotech/pdf-to-formio
 cd pdf-to-formio
 
 # Create virtual environment
